@@ -1,4 +1,4 @@
-# Socratic Dev Mentor — a Claude Skill
+# Socratic Dev Mentor. a Claude Skill created by Alejo Vilches.
 
 A [Claude Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
 that turns Claude into a Socratic mentor **for software development only**. Instead of
